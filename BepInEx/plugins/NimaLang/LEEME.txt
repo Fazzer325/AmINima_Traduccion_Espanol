@@ -1,0 +1,32 @@
+NimaLang - Traducción al español para Am I Nima
+================================================
+
+INSTALACIÓN
+1. Copia todo el contenido del archivo en la carpeta del juego, donde está "Am I Nima.exe"
+   (en Steam: clic derecho en el juego > Administrar > Ver archivos locales).
+2. Abre el juego. La primera vez tarda un poco más mientras BepInEx se prepara.
+3. En el menú principal pulsa el icono del globo (esquina superior derecha) y elige "Español".
+   El juego recuerda el idioma elegido para las siguientes veces.
+
+TECLAS
+- F8: abre la lista de idiomas en cualquier momento.
+- F9: recarga los archivos de idioma sin reiniciar el juego.
+
+NOTAS
+- La historia se traduce al cargar la partida. Si cambias de idioma a mitad de partida,
+  vuelve al menú principal o reinicia el juego para ver los diálogos en el nuevo idioma.
+- Las opciones están en BepInEx\config\nimalang.languages.cfg (se crea al abrir el juego).
+
+DESINSTALAR
+Borra winhttp.dll, doorstop_config.ini, .doorstop_version y la carpeta BepInEx
+de la carpeta del juego.
+
+Incluye BepInEx 5.4.23 (licencia LGPL-2.1): https://github.com/BepInEx/BepInEx
+
+
+NimaLang - Spanish translation for Am I Nima
+--------------------------------------------
+Install: copy everything into the game folder (next to "Am I Nima.exe"), start the game,
+click the globe icon in the title screen and pick "Español". F8 opens the language list,
+F9 reloads the language files. To uninstall, delete winhttp.dll, doorstop_config.ini,
+.doorstop_version and the BepInEx folder.

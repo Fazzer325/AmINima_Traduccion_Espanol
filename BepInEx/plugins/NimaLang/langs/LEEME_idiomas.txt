@@ -1,0 +1,24 @@
+Cómo añadir otro idioma
+=======================
+
+Cada archivo .json de esta carpeta es un idioma. Los que empiezan por "_" se ignoran.
+
+1. Copia es.json con el código del idioma nuevo, por ejemplo fr.json.
+2. Cambia al principio:
+     "code": "fr",
+     "name": "Français",
+     "author": "tu nombre"
+3. Traduce los valores (nunca las claves):
+   - "ink"      : toda la historia. Clave = frase original en inglés.
+   - "static"   : textos fijos de menús y botones. Clave = texto en inglés.
+   - "patterns" : textos con números (Día 3, Bucle 2...). Clave = expresión regular, $1 = el número.
+   - "tables"   : textos de las tablas del juego, por tabla y clave interna.
+   - "dialogue" : diálogos de exploración, por clave interna.
+   Respeta las etiquetas como <i>, <color=...>, <wiggle> y los prefijos "YOU:", "MOM:"... al
+   principio de las líneas de la historia.
+4. Para ver el inglés original de "tables" y "dialogue", pon DumpEnglish = true en
+   BepInEx\config\nimalang.languages.cfg y abre el juego: se crea _template_en.json aquí.
+5. Con el juego abierto pulsa F9 para recargar los cambios y F8 para elegir el idioma.
+
+Opcional: un icon.png en esta carpeta reemplaza el icono del globo.
+Si falta una traducción, se muestra el texto original en inglés.
